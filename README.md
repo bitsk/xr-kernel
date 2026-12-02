@@ -22,4 +22,6 @@ VR700 是独立板级候选，已包含 CPU/GPU、双 DSI、UFS、USB2 外设、
 
 构建不刷写设备、不变更启动选择，也不代表新的实机验收。型号用户态、固件安装、温控服务与 rootfs 配方归 openkylin-xr-integration 和 xr-image-tools。
 
+组装 MIX 单机 recovery 时，`packaging/build-recovery.py --wlan-identity baseline` 从同一台设备的基线 DTB 继承 WLAN 地址。如果旧基线已丢失该属性，使用 `--wlan-mac-file FILE` 读取这台设备私下核验的出厂地址（六组十六进制字节，以冒号分隔）。两个输入发生冲突时构建会失败。单机镜像及其构建目录只在本机保存。制作可公开分发的 MIX 镜像时使用 `--wlan-identity generic`，WLAN 节点会移除设备专属地址，装机时再配置每台设备的身份。
+
 MIX 和 VR700 从同一 qiyu-kernel 提交构建。MIX 使用 xr-scheduling 配置，VR700 使用自身的 tracking 配置，二者都包含各自设备树中的双 AW88261 路由。
