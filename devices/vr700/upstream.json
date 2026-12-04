@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/bitsk/qiyu-kernel.git",
-  "commit": "e4ecfd0a1800a62cebd7137a815dec915c98f8d5",
+  "commit": "8d671b8d2b8263a81b14755cc545cccbbb783ce3",
   "maintenance": "packaging wrapper for the canonical kernel; no duplicate driver patch stack",
   "upstream_linux_repository": "https://github.com/torvalds/linux.git",
   "profile": "tracking",

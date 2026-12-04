@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/bitsk/qiyu-kernel.git",
-  "commit": "ece3a58629013d0d7d87acc5f5c8ea8210c347f1",
+  "commit": "e71912b962f9ebeedeadaff47bd3f51605d83289",
   "maintenance": "packaging wrapper for the canonical kernel; no duplicate driver patch stack",
   "upstream_linux_repository": "https://github.com/torvalds/linux.git",
   "profile": "xr-scheduling",
